@@ -26,7 +26,31 @@ To create two specific classes — `Beans` and `Mango`. Then, create a **generic
 ---
 
 ## 💻 Program
-
+'''
+class Beans:
+    def type():
+        print("Vegetable")
+    def color():
+        print("Green")
+class Mango:
+    def type():
+        print("Fruit")
+    def color():
+        print("yellow")
+def func(obj):
+    obj.type()
+    obj.color()
+func(Beans)
+func(Mango)
+'''
 ## Output
+'''
+PS C:\Users\acer\Desktop\python_projects\Module-6> & 'C:\Users\acer\AppData\Local\Programs\Python\Python314\python.exe' 'c:\Users\acer\Desktop\python_projects\Module-6\polymorphism.py'
+Vegetable
+Green
+Fruit
+yellow
+'''
+<img width="1168" height="133" alt="image" src="https://github.com/user-attachments/assets/a2665144-556e-49f2-9b6b-e919563a2072" />
 
 ## Result
